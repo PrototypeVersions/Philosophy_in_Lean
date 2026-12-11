@@ -4,7 +4,7 @@ permissions:
   contents: read
 jobs:
   verify:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - name: Validate scholarly records and generated catalog
@@ -20,7 +20,11 @@ jobs:
       - name: Install browser for integration checks
         run: |
           python3 -m pip install playwright==1.58.0
-          python3 -m playwright install --with-deps chromium
+          if command -v google-chrome > /dev/null; then
+            echo "ATLAS_CHROMIUM=$(command -v google-chrome)" >> "$GITHUB_ENV"
+          else
+            python3 -m playwright install --with-deps chromium
+          fi
       - name: Exercise the reader, private workspace and editorial inbox
         run: python3 tests/browser.py
       - name: Archive the verified site
