@@ -1,0 +1,13 @@
+name: Check philosophical experiments
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  lean:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          auto-config: false
+      - run: python3 scripts/check.py --check
