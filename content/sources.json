@@ -1,0 +1,51 @@
+{
+  "frankfurt": {
+    "author": "Harry G. Frankfurt",
+    "year": 1969,
+    "title": "Alternate Possibilities and Moral Responsibility",
+    "publication": "The Journal of Philosophy 66 (23), 829–839",
+    "url": "https://www.jstor.org/stable/2023833"
+  },
+  "vaninwagen": {
+    "author": "Peter van Inwagen",
+    "year": 1975,
+    "title": "The Incompatibility of Free Will and Determinism",
+    "publication": "Philosophical Studies 27, 185–199",
+    "url": "https://andrewmbailey.com/pvi/Incompatibility_of_Free_Will_and_Determinism.pdf"
+  },
+  "fitch": {
+    "author": "Frederic B. Fitch",
+    "year": 1963,
+    "title": "A Logical Analysis of Some Value Concepts",
+    "publication": "The Journal of Symbolic Logic 28, 135–142",
+    "url": "https://doi.org/10.1093/acprof:oso/9780199285495.003.0003"
+  },
+  "sep": {
+    "author": "Stanford Encyclopedia of Philosophy",
+    "year": null,
+    "title": "Fitch’s Paradox of Knowability",
+    "publication": "Reference article",
+    "url": "https://plato.stanford.edu/entries/fitch-paradox/"
+  },
+  "myers": {
+    "author": "Blake Myers",
+    "year": 2019,
+    "title": "A Paradox Involving Representational States and Activities",
+    "publication": "Thought 8 (2), 96–100",
+    "url": "https://doi.org/10.1002/tht3.409"
+  },
+  "priest": {
+    "author": "Graham Priest",
+    "year": 2021,
+    "title": "Myers’ paradox",
+    "publication": "Thought 10 (2), 147–154",
+    "url": "https://doi.org/10.1002/tht3.480"
+  },
+  "derivation": {
+    "author": "Blake Myers",
+    "year": 2018,
+    "title": "A Paradox Regarding Representation",
+    "publication": "The Brains Blog",
+    "url": "https://philosophyofbrains.com/2018/10/09/a-paradox-regarding-representation.aspx"
+  }
+}

@@ -1,13 +1,30 @@
-name: Check philosophical experiments
-on: [push, pull_request]
+name: Verify atlas and formalizations
+on: [push, pull_request, workflow_dispatch]
 permissions:
   contents: read
 jobs:
-  lean:
+  verify:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: leanprover/lean-action@v1
+      - name: Validate scholarly records and generated catalog
+        run: python3 scripts/build.py --check
+      - name: Check the finite models and editorial packet
+        run: node --test tests/atlas.test.cjs
+      - name: Install elan
+        run: |
+          curl --fail --silent --show-error --location https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Verify pinned Lean proofs and exported LP solutions
+        run: python3 scripts/check.py --check
+      - name: Install browser for integration checks
+        run: |
+          python3 -m pip install playwright==1.58.0
+          python3 -m playwright install --with-deps chromium
+      - name: Exercise the reader, private workspace and editorial inbox
+        run: python3 tests/browser.py
+      - name: Archive the verified site
+        uses: actions/upload-artifact@v4
         with:
-          auto-config: false
-      - run: python3 scripts/check.py --check
+          name: philosophy-atlas
+          path: dist/

@@ -1,0 +1,59 @@
+{
+  "id": "knowability",
+  "version": 1,
+  "area": "Epistemology",
+  "title": "From knowability to knowledge",
+  "subtitle": "Fitch’s paradox",
+  "sources": [
+    "fitch",
+    "sep"
+  ],
+  "summary": "If every truth could be known, what room remains for a truth that nobody knows?",
+  "scope": "The proof uses structured contents and a possible-world interpretation. Its constructive and classical conclusions differ at the double-negation step. The restricted countermodel covers the displayed empirical atom.",
+  "claims": [
+    {
+      "id": "mixed",
+      "role": "Premise instance",
+      "title": "A true claim of the form “p and p is unknown” is knowable.",
+      "detail": "Allow the knowability principle to apply to a mixed claim which includes a description of ignorance.",
+      "source": "sep",
+      "locator": "The knowability argument"
+    },
+    {
+      "id": "factivity",
+      "role": "Assumption",
+      "title": "Knowledge entails truth.",
+      "detail": "If the mixed claim is known at a world, its claim that p is unknown holds there.",
+      "source": "sep",
+      "locator": "The knowability argument"
+    },
+    {
+      "id": "projection",
+      "role": "Assumption",
+      "title": "Knowing the mixed claim gives knowledge of p.",
+      "detail": "Projection supplies exactly what the second conjunct denies at that world.",
+      "source": "sep",
+      "locator": "The knowability argument"
+    }
+  ],
+  "labs": [
+    {
+      "label": "Unrestricted · classical",
+      "href": "lab.html#fitch/classical"
+    },
+    {
+      "label": "Unrestricted · constructive",
+      "href": "lab.html#fitch/constructive"
+    },
+    {
+      "label": "Restricted · countermodel",
+      "href": "lab.html#fitch/restricted"
+    }
+  ],
+  "related": [
+    {
+      "id": "representation",
+      "reason": "Both reconstructions ask which contents can be represented. Their semantics differ, so the atlas keeps their formal checks separate."
+    }
+  ]
+}

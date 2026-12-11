@@ -77,7 +77,7 @@ function render() {
   $("translation").innerHTML='<p>'+entry.translation+'</p><p>'+entry.sources+'</p>';
   const source=lab==="fitch"?"Fitch":"Myers";
   $("proof").innerHTML='<p><code>'+source+'.'+(v.decl||'LP.all_tests')+'</code></p><p>'+(v.audit||'The all_tests theorem classifies all three responses to a glut. The displayed assignments are exported by evaluating the same equations in Lean. These are local semantic results for this reconstruction.')+'</p><p><a href="proofs/'+source+'.lean">Read the complete Lean file</a></p>';
-  $("challenge").href=repo+'/issues/new?title='+encodeURIComponent(entry.topic.split(' · ')[1]+' — '+v.label)+'&body='+encodeURIComponent('Experiment: '+lab+'/'+variant+'\n\nWhich premise or translation would you change?\n\nWhat changes in the argument?\n\nSource or example (optional):');
+  $("challenge").href=repo+'/issues/new?title='+encodeURIComponent(entry.topic.split(' · ')[1]+' — '+v.label)+'&body='+encodeURIComponent('Atlas target: '+(lab==='fitch'?'knowability':'representation')+'@v1\nType: Alternative reading\n\nExperiment: '+lab+'/'+variant+'\n\nWhich premise or translation would you change?\n\nWhat changes in the argument?\n\nSource or example (optional):');
   $("notice").textContent='';
   document.title=entry.topic.split(' · ')[1]+' · The Philosophy Lab';
 }

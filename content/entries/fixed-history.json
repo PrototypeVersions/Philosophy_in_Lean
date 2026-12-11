@@ -1,0 +1,111 @@
+{
+  "id": "fixed-history",
+  "version": 1,
+  "area": "Metaphysics",
+  "title": "Which alternatives does determinism exclude?",
+  "subtitle": "Past, laws and ability",
+  "sources": [
+    "vaninwagen",
+    "frankfurt"
+  ],
+  "summary": "A fixed past and fixed laws constrain possible futures. What extra premise turns that constraint into a claim about an agent’s ability?",
+  "scope": "An editorial abstraction of the move from determinism to inability, followed by a cross-paper reconstruction. The ability bridge is stated separately so that readers can contest it. The routes abbreviate the modal argument in van Inwagen’s paper.",
+  "framework": "action-case-v1",
+  "claims": [
+    {
+      "id": "determinism",
+      "role": "Supposition",
+      "title": "Suppose determinism holds.",
+      "detail": "Take a particular action in a deterministic history for the purpose of this argument.",
+      "source": "vaninwagen",
+      "locator": "Part I, pp. 185–187",
+      "formula": "D"
+    },
+    {
+      "id": "settled",
+      "role": "Deterministic implication",
+      "title": "Under determinism the same past and laws exclude a different action.",
+      "detail": "A difference in this observable action amounts to a difference in the later state. The formula records the consequence for this case.",
+      "source": "vaninwagen",
+      "locator": "Part I, p. 186",
+      "formula": [
+        "implies",
+        "D",
+        [
+          "not",
+          "F"
+        ]
+      ]
+    },
+    {
+      "id": "bridge",
+      "role": "Interpretive bridge",
+      "title": "Ability to act otherwise requires a different future with the same past and laws.",
+      "detail": "This is the atlas’s explicit bridge between a modal reading of ability and the physical condition. Accepting it is a substantive choice. The paper develops a longer argument using claims about what an agent can render false.",
+      "source": "vaninwagen",
+      "locator": "Parts II–III",
+      "formula": [
+        "implies",
+        "A",
+        "F"
+      ]
+    },
+    {
+      "id": "inability",
+      "role": "Conclusion",
+      "title": "The agent could not have acted otherwise.",
+      "detail": "No accessible alternative action survives if ability requires a future with the same past and laws.",
+      "source": "vaninwagen",
+      "locator": "Part III",
+      "formula": [
+        "not",
+        "A"
+      ]
+    },
+    {
+      "id": "no-responsibility",
+      "role": "Cross-paper conclusion",
+      "title": "The agent is not morally responsible for this action.",
+      "detail": "This further conclusion needs a responsibility principle. It belongs to the atlas’s comparison of the two papers.",
+      "source": "frankfurt",
+      "locator": "§I, p. 829",
+      "formula": [
+        "not",
+        "R"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "ability",
+      "title": "From determinism to inability",
+      "premises": [
+        "determinism",
+        "settled",
+        "bridge"
+      ],
+      "target": "inability",
+      "proof": "FreeWill.lean",
+      "theorem": "fixed_history_inability",
+      "note": "Removing the bridge permits a valuation in which the agent has an alternative despite the absence of a different same-past, same-laws future."
+    },
+    {
+      "id": "responsibility",
+      "title": "From inability to an excuse",
+      "premises": [
+        "inability",
+        "alternate-possibilities/pap"
+      ],
+      "target": "no-responsibility",
+      "proof": "FreeWill.lean",
+      "theorem": "excuse_from_pap",
+      "note": "This comparison instantiates both papers for one agent and action. The interpretation of ability is a shared assumption."
+    }
+  ],
+  "related": [
+    {
+      "id": "alternate-possibilities",
+      "reason": "Frankfurt disputes the responsibility principle needed for the second inference."
+    }
+  ]
+}

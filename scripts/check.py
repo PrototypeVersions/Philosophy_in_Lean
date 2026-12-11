@@ -11,7 +11,8 @@ def lean(path):
     return subprocess.run(["lean", str(path)], cwd=root, check=True, text=True,
                           stdout=subprocess.PIPE).stdout
 
-print(lean(site / "proofs/Fitch.lean"), end="")
+for filename in ("FreeWill.lean", "Fitch.lean"):
+    print(lean(site / "proofs" / filename), end="")
 source = (site / "proofs/Myers.lean").read_text()
 # Export from the same LP operations and equalities as the checked theorem.
 export = """
@@ -38,4 +39,4 @@ if "--check" in sys.argv:
         sys.exit("LP display data differ from the verified export")
 else:
     target.write_text(asset)
-print("Both Lean files checked. Solution counts:", [len(v) for v in by_test.values()])
+print("All three Lean files checked. Solution counts:", [len(v) for v in by_test.values()])

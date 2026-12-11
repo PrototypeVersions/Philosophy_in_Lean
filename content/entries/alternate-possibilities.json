@@ -1,0 +1,113 @@
+{
+  "id": "alternate-possibilities",
+  "version": 1,
+  "area": "Ethics",
+  "title": "Responsibility without alternatives",
+  "subtitle": "The Frankfurt case",
+  "sources": [
+    "frankfurt"
+  ],
+  "summary": "Can an agent be responsible for an action when a standby intervener has ruled out doing otherwise?",
+  "scope": "A reconstruction of the Jones and Black case. The two judgments about Jones are open to dispute. The principle is instantiated for this action. Rejecting that local conditional supplies a counterexample to the universal principle.",
+  "framework": "action-case-v1",
+  "claims": [
+    {
+      "id": "responsible",
+      "role": "Case judgment",
+      "title": "Jones is responsible for the action.",
+      "detail": "Black stands ready to intervene. Jones acts on his own reasons and Black stays idle. The attribution of responsibility is a judgment about the actual sequence.",
+      "source": "frankfurt",
+      "locator": "§IV, pp. 835–836",
+      "formula": "R"
+    },
+    {
+      "id": "blocked",
+      "role": "Case judgment",
+      "title": "Jones could not have acted otherwise.",
+      "detail": "The intervener would have secured the same action had Jones begun to choose differently. Whether some finer alternative remains is an interpretive question.",
+      "source": "frankfurt",
+      "locator": "§IV, pp. 835–836",
+      "formula": [
+        "not",
+        "A"
+      ]
+    },
+    {
+      "id": "pap",
+      "role": "Principle instance",
+      "title": "Responsibility requires an alternative.",
+      "detail": "Applied to this case, if Jones is responsible then he could have acted otherwise.",
+      "source": "frankfurt",
+      "locator": "§I, p. 829",
+      "formula": [
+        "implies",
+        "R",
+        "A"
+      ]
+    },
+    {
+      "id": "counterexample",
+      "role": "Conclusion",
+      "title": "This case violates the principle of alternate possibilities.",
+      "detail": "The case defeats the local conditional if both judgments hold for the same action under the same sense of ability.",
+      "source": "frankfurt",
+      "locator": "§§IV–V, pp. 835–837",
+      "formula": [
+        "not",
+        [
+          "implies",
+          "R",
+          "A"
+        ]
+      ]
+    },
+    {
+      "id": "revised",
+      "role": "Rival principle",
+      "title": "An action done only because it was unavoidable is excused.",
+      "detail": "This local rendering of Frankfurt’s proposed replacement distinguishes an explanatory role for the constraint from its mere presence.",
+      "source": "frankfurt",
+      "locator": "§V, pp. 838–839",
+      "formula": [
+        "implies",
+        "E",
+        [
+          "not",
+          "R"
+        ]
+      ]
+    },
+    {
+      "id": "idle",
+      "role": "Case description",
+      "title": "The constraint was not the sole explanation of Jones’s action.",
+      "detail": "Black’s standby plan was idle in the actual sequence. The difference between absence of alternatives and explanation by constraint matters here.",
+      "source": "frankfurt",
+      "locator": "§§IV–V, pp. 836–839",
+      "formula": [
+        "not",
+        "E"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "standby",
+      "title": "The standby-intervener inference",
+      "premises": [
+        "responsible",
+        "blocked"
+      ],
+      "target": "counterexample",
+      "proof": "FreeWill.lean",
+      "theorem": "standby_counterexample",
+      "note": "Withdraw either case judgment to inspect a valuation where the remaining premise holds and the conclusion fails."
+    }
+  ],
+  "related": [
+    {
+      "id": "fixed-history",
+      "reason": "The two entries share a claim about an alternative action. Connect them only when the agent, occasion and sense of ability match."
+    }
+  ]
+}

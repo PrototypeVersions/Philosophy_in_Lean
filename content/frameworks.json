@@ -1,0 +1,13 @@
+{
+  "action-case-v1": {
+    "title": "One agent, one action",
+    "description": "All selections concern the same stipulated agent, action, time and sense of responsibility. Each valuation assigns ordinary classical truth values. Choosing a negative attitude toward a conditional denies that particular instance.",
+    "atoms": {
+      "R": "The agent is morally responsible for this action.",
+      "A": "The agent could have acted otherwise.",
+      "F": "A future with a different action shares the actual past and laws.",
+      "D": "Determinism holds in this case.",
+      "E": "The agent acted only because they could not do otherwise."
+    }
+  }
+}

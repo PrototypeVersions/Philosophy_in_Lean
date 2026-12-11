@@ -1,0 +1,52 @@
+{
+  "id": "representation",
+  "version": 1,
+  "area": "Philosophical logic",
+  "title": "A paradox of representation",
+  "subtitle": "Myers and Priest",
+  "sources": [
+    "myers",
+    "priest",
+    "derivation"
+  ],
+  "summary": "What happens when an assertion reports that nobody accurately asserts anything stronger on its own side?",
+  "scope": "An atlas reconstruction of a bilateral case in the three-valued Logic of Paradox (LP). The two sharp accuracy tests are alternative formal readings offered for comparison. The table concerns the local equations under the stated inventory assumptions.",
+  "claims": [
+    {
+      "id": "content",
+      "role": "Construction",
+      "title": "Each speaker makes a claim about the inventory of assertions.",
+      "detail": "The report joins a claim about the world to a claim about stronger representations. The original paradox and the local formal model should be read at their respective levels.",
+      "source": "derivation",
+      "locator": "Public derivation"
+    },
+    {
+      "id": "accuracy",
+      "role": "Interpretive choice",
+      "title": "Choose how an accuracy test treats a statement that is both true and false.",
+      "detail": "The LP reconstruction preserves the two classical values and varies the response on the third. Priest’s discussion motivates examining paraconsistent readings.",
+      "source": "priest",
+      "locator": "Discussion note, pp. 147–154"
+    }
+  ],
+  "labs": [
+    {
+      "label": "Ordinary LP negation",
+      "href": "lab.html#myers/ordinary"
+    },
+    {
+      "label": "Only fully true counts",
+      "href": "lab.html#myers/exclusive"
+    },
+    {
+      "label": "Any truth counts",
+      "href": "lab.html#myers/inclusive"
+    }
+  ],
+  "related": [
+    {
+      "id": "knowability",
+      "reason": "Fitch’s mixed claim also mentions a limitation on representation, using a different formal interpretation."
+    }
+  ]
+}
